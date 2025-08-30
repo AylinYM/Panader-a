@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Panadería Delicia - Pedidos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav-bar">
+        <h1>Panadería Delicia</h1>
+        <ul class="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="pedidos.html">Pedidos</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content">
+        <h2>Haz tu Pedido</h2>
+        <p>Rápido, fácil y seguro</p>
+      </div>
+    </header>
+
+    <section class="form-pedido">
+      <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required />
+
+        <label for="producto">Producto:</label>
+        <select id="producto" name="producto" required>
+          <option value="">Selecciona un producto</option>
+          <option value="pan">Pan Artesanal</option>
+          <option value="bizcocho">Bizcocho</option>
+          <option value="pizza">Pizza</option>
+          <option value="pionono">Pionono</option>
+          <option value="pye">Pye de Manzana</option>
+          <option value="torta">Torta Helada</option>
+        </select>
+
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" id="cantidad" name="cantidad" min="1" required />
+
+        <input type="submit" value="Enviar Pedido" />
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p class="copy">&copy; 2025 Panadería Delicia</p>
+    </footer>
+  </body>
+</html>
